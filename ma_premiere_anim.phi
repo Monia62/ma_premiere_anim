@@ -1,0 +1,1622 @@
+<addr>
+librairi="_EAnim.AnimComponent.librairi"
+fillrect="_EAnim.AnimComponent.fillrect"
+anim="_EAnim.AnimComponent.anim"
+tabobj="_EAnim.AnimComponent.tabobj"
+Ph_Piece="_EAnim.AnimComponent.Ph_Piece"
+PhKey="_EAnim.AnimComponent.PhKey"
+actNum="_EAnim.AnimComponent.Action.PhActionNum"
+actScript="_EAnim.AnimComponent.Action.PhActionScript"
+couchtab="_EAnim.AnimComponent.couchtab"
+couche="_EAnim.AnimComponent.couche"
+im="_EAnim.AnimComponent.im"
+Ph_Sprite="_EAnim.AnimComponent.Ph_Sprite"
+AttrsEditor="_EAnim.AnimComponent.AttrsEditors.AttrsEditor"
+txtaff="_EAnim.AnimComponent.txtaff"
+txtstyle="_EAnim.AnimComponent.txtstyle"
+txttab="_EAnim.AnimComponent.txttab"
+</addr>
+<eanim>
+<program>"E-Anim/html"</program>
+<version>2020064</version>
+<scale>1000</scale>
+<url_js>"! (No url)\ "</url_js>
+<projet><fond>500 375 255 255 255 61</fond>
+<attrs>40 1 8 -1 -1 3 </attrs>
+</projet><composants><newlib><librairi>
+<libattrs>fond_opaque nom_var_not_globales</libattrs>
+<attrs>233 97</attrs>
+</librairi>
+</newlib><table>
+
+//------- Compos # 0 -------------------------------
+<fillrect><id>0 4 "vide" 1
+</id>
+<coords>0 0 0 0 non_icon</coords>
+-1 0 0 0 1</fillrect>
+
+
+//------- Compos # 1 -------------------------------
+<anim>
+<id>1 11 "ecrandebase" 1
+</id>
+<attrs>0 10 20 1  0 </attrs>
+<tabobj><table>
+0 <Ph_Piece><id>-1 15 "w_porte_gauche" 0
+</id>
+<attrs>1 1 121 8 0 -1 0 0 0 0 22020096 X X X X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 2</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+60 <PhKey>1 -245</PhKey>
+120 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+60 <PhKey>1 0</PhKey>
+120 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+
+1 <Ph_Piece><id>-1 15 "w_porte_droite" 0
+</id>
+<attrs>1 1 121 8 0 -1 0 0 0 0 22020096 X X X X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 3</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 250</PhKey>
+60 <PhKey>1 496</PhKey>
+120 <PhKey>1 250</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+60 <PhKey>1 0</PhKey>
+120 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 1</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+
+2 <Ph_Piece><id>-1 15 "_stop__phi_" 0
+</id>
+<attrs>1 0 121 7 0 -1 0 0 0 0 22020096 X X X X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 2</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+0 <actNum>1 0 <ActionInfos> 804000 </ActionInfos>  0 1 </actNum>
+
+60 <actNum>1 0 <ActionInfos> 804000 </ActionInfos>  0 1 </actNum>
+
+120 <actNum>1 0 <ActionInfos> 804000 </ActionInfos>  0 1 </actNum>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+
+3 <Ph_Piece><id>-1 15 "w_fond" 0
+</id>
+<attrs>1 1 121 4 0 -1 0 0 0 0 22020096 X X X X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 4</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 3</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+
+4 <Ph_Piece><id>-1 15 "w_personnage" 0
+</id>
+<attrs>1 1 121 4 0 -1 0 0 0 0 22020096 X X X X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 5</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 4</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 -4</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 4</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+
+5 <Ph_Piece><id>-1 15 "w_oiseau" 0
+</id>
+<attrs>1 1 121 7 0 -1 0 0 0 0 22020096 X X X X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+1 <PhKey>1 6</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+1 <PhKey>1 250</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+1 <PhKey>1 187</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 5</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+
+6 <Ph_Piece><id>-1 15 "w_cadre" 0
+</id>
+<attrs>1 1 121 4 0 -1 0 0 0 0 22020096 X X X X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 8</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 6</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+
+7 <Ph_Piece><id>-1 15 "w_button_simple" 0
+</id>
+<attrs>1 1 121 6 0 -1 0 0 0 0 22020096 X X X X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 85</PhKey>
+1 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 7</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 357</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 7</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+0 <actScript>20 0 <ActionInfos> 804000 </ActionInfos>   1
+"this.wvGroupGotoFrame( 1 );<br>	this.play();<br>/*System correctif*/ WvAnim.Mp3Play(&quot;https://www.image2url.com/r2/default/audio/1780597702453-2ecadd3d-c99f-44e5-a6da-3d565cc68d94.mp3&quot;);"
+</actScript>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+
+8 <Ph_Piece><id>-1 15 "w_button_simple0" 0
+</id>
+<attrs>1 1 121 8 0 -1 0 0 0 0 22020096 X X X X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+60 <PhKey>1 91</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 193</PhKey>
+60 <PhKey>1 448</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 178</PhKey>
+60 <PhKey>1 356</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 8</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+60 <actScript>20 0 <ActionInfos> 804000 </ActionInfos>   1
+"this.wvGroupGotoFrame( 61 );<br>	this.play();<br>/*System correctif*/ WvAnim.Mp3Stop();"
+</actScript>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+
+9 <Ph_Piece><id>-1 15 "sans_nom55" 0
+</id>
+<attrs>1 0 121 8 0 -1 0 0 0 0 22020096 X X X X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+120 <PhKey>1 9</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 190</PhKey>
+120 <PhKey>1 20</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 157</PhKey>
+120 <PhKey>1 21</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 9</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+120 <actScript>20 0 <ActionInfos> 804000 </ActionInfos>   1
+"this.gotoAndStop( 0 );"
+</actScript>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+</table>
+<couchtab><attrs>30 10</attrs>
+<table>
+0 <couche> 0 6 0</couche>
+1 <couche> 0 5 1</couche>
+2 <couche> 0 4 2</couche>
+3 <couche> 0 9 3</couche>
+4 <couche> 0 7 4</couche>
+5 <couche> 0 8 5</couche>
+6 <couche> 0 3 6</couche>
+7 <couche> 0 2 7</couche>
+8 <couche> 0 1 8</couche>
+9 <couche> 0 0 9</couche>
+</table>
+</couchtab>
+</tabobj>
+<face_common><css>"""""""""""                   /*refresh*/WvBubblePlayer.refreshUser=25;/*refresh*/"""""
+</css>
+</face_common> </anim>
+
+
+//------- Compos # 2 -------------------------------
+<im><id>2 1 "porte_gauche_jpg" 1
+</id>
+<coords>0 0 250 375 non_icon</coords>
+"porte_gauche.jpg" "*"</im>
+
+
+//------- Compos # 3 -------------------------------
+<im><id>3 1 "porte_droite_jpg" 1
+</id>
+<coords>0 0 250 375 non_icon</coords>
+"porte_droite.jpg" "*"</im>
+
+
+//------- Compos # 4 -------------------------------
+<im><id>4 1 "fond_jpg" 1
+</id>
+<coords>0 0 500 375 non_icon</coords>
+"fond.jpg" "*"</im>
+
+
+//------- Compos # 5 -------------------------------
+<im><id>5 1 "personnage_png" 1
+</id>
+<coords>0 0 500 375 non_icon</coords>
+"personnage.png" "*"</im>
+
+
+//------- Compos # 6 -------------------------------
+<Ph_Sprite>
+<id>6 11 "anim__0" 1
+</id>
+<attrs>250 1 10 1  1024 </attrs>
+<tabobj><table>
+0 <Ph_Piece><id>-1 15 "w_oiseau_a_droite" 0
+</id>
+<attrs>1 1 151 14 0 -1 0 0 0 0 22020096 X X X X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 7</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 -304</PhKey>
+50 <PhKey>1 256</PhKey>
+90 <PhKey>1 256</PhKey>
+150 <PhKey>1 -304</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 -148</PhKey>
+50 <PhKey>1 -52</PhKey>
+90 <PhKey>1 -52</PhKey>
+150 <PhKey>1 -148</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+0 <PhKey>1 1000</PhKey>
+89 <PhKey>1 1000</PhKey>
+90 <PhKey>1 -1000</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+0 <PhKey>1 1000</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+</table>
+<couchtab><attrs>10 1</attrs>
+<table>
+0 <couche> 0 0 0</couche>
+</table>
+</couchtab>
+</tabobj>
+</Ph_Sprite>
+
+
+//------- Compos # 7 -------------------------------
+<im><id>7 1 "oiseau_a_droite_gif" 1
+</id>
+<coords>0 0 50 52 non_icon</coords>
+"oiseau_a_droite.gif" "*"</im>
+
+
+//------- Compos # 8 -------------------------------
+<im><id>8 1 "cadre_png" 1
+</id>
+<coords>0 0 500 375 non_icon</coords>
+"cadre.png" "*"</im>
+
+
+//------- Compos # 9 -------------------------------
+<fillrect><id>9 4 "sans_nom55" 0
+</id>
+<coords>0 0 27 28 non_icon</coords>
+6 0 0 0 1</fillrect>
+
+
+//------- Compos # 10 -------------------------------
+
+
+//------- Compos # 11 -------------------------------
+
+
+//------- Compos # 12 -------------------------------
+
+
+//------- Compos # 13 -------------------------------
+
+
+//------- Compos # 14 -------------------------------
+
+
+//------- Compos # 15 -------------------------------
+
+
+//------- Compos # 16 -------------------------------
+
+
+//------- Compos # 17 -------------------------------
+
+
+//------- Compos # 18 -------------------------------
+
+
+//------- Compos # 19 -------------------------------
+
+
+//------- Compos # 20 -------------------------------
+
+
+//------- Compos # 21 -------------------------------
+
+
+//------- Compos # 22 -------------------------------
+
+
+//------- Compos # 23 -------------------------------
+
+
+//------- Compos # 24 -------------------------------
+
+
+//------- Compos # 25 -------------------------------
+
+
+//------- Compos # 26 -------------------------------
+
+
+//------- Compos # 27 -------------------------------
+
+
+//------- Compos # 28 -------------------------------
+
+
+//------- Compos # 29 -------------------------------
+
+
+//------- Compos # 30 -------------------------------
+
+
+//------- Compos # 31 -------------------------------
+
+
+//------- Compos # 32 -------------------------------
+
+
+//------- Compos # 33 -------------------------------
+
+
+//------- Compos # 34 -------------------------------
+
+
+//------- Compos # 35 -------------------------------
+
+
+//------- Compos # 36 -------------------------------
+
+
+//------- Compos # 37 -------------------------------
+
+
+//------- Compos # 38 -------------------------------
+
+
+//------- Compos # 39 -------------------------------
+
+
+//------- Compos # 40 -------------------------------
+
+
+//------- Compos # 41 -------------------------------
+
+
+//------- Compos # 42 -------------------------------
+
+
+//------- Compos # 43 -------------------------------
+
+
+//------- Compos # 44 -------------------------------
+
+
+//------- Compos # 45 -------------------------------
+
+
+//------- Compos # 46 -------------------------------
+
+
+//------- Compos # 47 -------------------------------
+
+
+//------- Compos # 48 -------------------------------
+
+
+//------- Compos # 49 -------------------------------
+
+
+//------- Compos # 50 -------------------------------
+
+
+//------- Compos # 51 -------------------------------
+
+
+//------- Compos # 52 -------------------------------
+
+
+//------- Compos # 53 -------------------------------
+
+
+//------- Compos # 54 -------------------------------
+
+
+//------- Compos # 55 -------------------------------
+
+
+//------- Compos # 56 -------------------------------
+
+
+//------- Compos # 57 -------------------------------
+
+
+//------- Compos # 58 -------------------------------
+
+
+//------- Compos # 59 -------------------------------
+
+
+//------- Compos # 60 -------------------------------
+
+
+//------- Compos # 61 -------------------------------
+
+
+//------- Compos # 62 -------------------------------
+
+
+//------- Compos # 63 -------------------------------
+
+
+//------- Compos # 64 -------------------------------
+
+
+//------- Compos # 65 -------------------------------
+
+
+//------- Compos # 66 -------------------------------
+
+
+//------- Compos # 67 -------------------------------
+
+
+//------- Compos # 68 -------------------------------
+
+
+//------- Compos # 69 -------------------------------
+
+
+//------- Compos # 70 -------------------------------
+
+
+//------- Compos # 71 -------------------------------
+
+
+//------- Compos # 72 -------------------------------
+
+
+//------- Compos # 73 -------------------------------
+
+
+//------- Compos # 74 -------------------------------
+
+
+//------- Compos # 75 -------------------------------
+
+
+//------- Compos # 76 -------------------------------
+
+
+//------- Compos # 77 -------------------------------
+
+
+//------- Compos # 78 -------------------------------
+
+
+//------- Compos # 79 -------------------------------
+
+
+//------- Compos # 80 -------------------------------
+
+
+//------- Compos # 81 -------------------------------
+
+
+//------- Compos # 82 -------------------------------
+
+
+//------- Compos # 83 -------------------------------
+
+
+//------- Compos # 84 -------------------------------
+
+
+//------- Compos # 85 -------------------------------
+<SpriteButton>
+<id>85 12 "bt_anim_60" 1
+</id>
+<attrs>100 4 10 1  33557506 pages_ pages_  0 1 2 1 0 46 20 -3</attrs>
+<tabobj><table>
+0 <Ph_Piece><id>-1 15 "adjust" 0
+</id>
+<attrs>1 0 4 4 0 -1 0 0 0 0 0 X X X X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 90</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+
+1 <Ph_Piece><id>-1 15 "btimage" 0
+</id>
+<attrs>1 0 4 10 0 -1 0 0 0 0 0 X X X X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 23</PhKey>
+1 <PhKey>1 23</PhKey>
+2 <PhKey>1 23</PhKey>
+3 <PhKey>1 23</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 8</PhKey>
+1 <PhKey>1 8</PhKey>
+2 <PhKey>1 8</PhKey>
+3 <PhKey>1 8</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 1</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+
+2 <Ph_Piece><id>-1 15 "bttxt" 0
+<options>
+_yMouse 1 6
+_xMouse 1 21
+</options>
+</id>
+<attrs>1 0 4 12 0 -1 0 0 0 0 0 X X X X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 86</PhKey>
+1 <PhKey>1 87</PhKey>
+2 <PhKey>1 88</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 6</PhKey>
+1 <PhKey>1 6</PhKey>
+2 <PhKey>1 6</PhKey>
+3 <PhKey>1 6</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 -2</PhKey>
+1 <PhKey>1 -2</PhKey>
+2 <PhKey>1 -2</PhKey>
+3 <PhKey>1 -2</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 2</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+
+3 <Ph_Piece><id>-1 15 "adjust0" 0
+<AttrsEditor>
+"adjust();"
+<Params> 0 </Params>
+</AttrsEditor>
+</id>
+<attrs>1 0 4 6 0 -1 0 0 0 0 0 _flag2 13349 X X "adjust();"X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 89</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 3</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+0 <actScript>20 1 <ActionInfos> 804000 </ActionInfos>   1
+"/*[AS]*/<br>// Construit le mask SWF pour un group &quot;cropp&eacute;&quot; (qui efface ce qui d&eacute;passe)<br>//________________________________________<br>		// R&eacute;cup&egrave;re les donn&eacute;es utiles<br>coords = $piece_of_action_coords$;<br>lg = coords[2];<br>ht = coords[3];<br>grMaster = _this;<br>		// Construit le rectangle du masque<br>_this.createEmptyMovieClip(&quot;gr&quot;, 5);<br>-&gt;gr.beginFill(255, 0);<br>-&gt;gr.moveTo(0, 0);<br>-&gt;gr.lineTo(0, ht);<br>-&gt;gr.lineTo(lg, ht);<br>-&gt;gr.lineTo(lg, 0);<br>-&gt;gr.lineTo(0, 0);<br>-&gt;gr.endFill(0, 0);<br>		// D&eacute;fini le masque<br>_this.setMask(gr);<br>/*[/AS]*/<br>"
+</actScript>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+0 <PhKey>1 100</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+</table>
+<couchtab><attrs>10 4</attrs>
+<table>
+0 <couche> 0 2 0</couche>
+1 <couche> 0 1 1</couche>
+2 <couche> 0 0 2</couche>
+3 <couche> 0 3 3</couche>
+</table>
+</couchtab>
+</tabobj>
+<pages>0 0 13 0 </pages> <face_common></face_common> </SpriteButton>
+
+
+//------- Compos # 86 -------------------------------
+<txtaff><id>86 2 "txt" 0
+</id>
+<coords>0 0 33 20 non_icon</coords>
+<txtstyle>"sans_nom61" "Arial" 14 1 3 0 128 0 128 "Arial"</txtstyle>
+<txttab><attrs>1 1</attrs>
+"Play"
+</txttab>
+Fixe Non_saisie <var_name>"varNameDefault"</var_name></txtaff>
+
+
+//------- Compos # 87 -------------------------------
+<txtaff><id>87 2 "txt" 0
+</id>
+<coords>0 0 33 20 non_icon</coords>
+<txtstyle>"sans_nom61" "Arial" 14 1 3 0 255 200 255 "Arial"</txtstyle>
+<txttab><attrs>1 1</attrs>
+"Play"
+</txttab>
+Fixe Non_saisie <var_name>"varNameDefault"</var_name></txtaff>
+
+
+//------- Compos # 88 -------------------------------
+<txtaff><id>88 2 "txt" 0
+</id>
+<coords>0 0 33 20 non_icon</coords>
+<txtstyle>"sans_nom61" "Arial" 14 1 3 0 0 0 0 "Arial"</txtstyle>
+<txttab><attrs>1 1</attrs>
+"Play"
+</txttab>
+Fixe Non_saisie <var_name>"varNameDefault"</var_name></txtaff>
+
+
+//------- Compos # 89 -------------------------------
+<fillrect><id>89 4 "adjust" 0
+</id>
+<coords>0 0 46 20 non_icon</coords>
+0 0 0 0 1</fillrect>
+
+
+//------- Compos # 90 -------------------------------
+<fillrect><id>90 4 "forme_sans_nom" 0
+</id>
+<coords>0 0 46 20 non_icon</coords>
+6 255 255 255 1</fillrect>
+
+
+//------- Compos # 91 -------------------------------
+<SpriteButton>
+<id>91 12 "bt_anim_60" 1
+</id>
+<attrs>100 4 10 1  33557506 pages_ pages_  0 1 2 1 0 42 20 -3</attrs>
+<tabobj><table>
+0 <Ph_Piece><id>-1 15 "adjust" 0
+</id>
+<attrs>1 0 4 4 0 -1 0 0 0 0 0 X X X X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 96</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+
+1 <Ph_Piece><id>-1 15 "btimage" 0
+</id>
+<attrs>1 0 4 10 0 -1 0 0 0 0 0 X X X X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 21</PhKey>
+1 <PhKey>1 21</PhKey>
+2 <PhKey>1 21</PhKey>
+3 <PhKey>1 21</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 8</PhKey>
+1 <PhKey>1 8</PhKey>
+2 <PhKey>1 8</PhKey>
+3 <PhKey>1 8</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 1</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+
+2 <Ph_Piece><id>-1 15 "bttxt" 0
+<options>
+_yMouse 1 12
+_xMouse 1 29
+</options>
+</id>
+<attrs>1 0 4 12 0 -1 0 0 0 0 0 X X X X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 92</PhKey>
+1 <PhKey>1 93</PhKey>
+2 <PhKey>1 94</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 2</PhKey>
+1 <PhKey>1 2</PhKey>
+2 <PhKey>1 2</PhKey>
+3 <PhKey>1 2</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 -2</PhKey>
+1 <PhKey>1 -2</PhKey>
+2 <PhKey>1 -2</PhKey>
+3 <PhKey>1 -2</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 2</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+
+3 <Ph_Piece><id>-1 15 "adjust0" 0
+<AttrsEditor>
+"adjust();"
+<Params> 0 </Params>
+</AttrsEditor>
+</id>
+<attrs>1 0 4 6 0 -1 0 0 0 0 0 _flag2 13349 X X "adjust();"X 0 0 0 0 0 </attrs>
+<table>
+<piste><attrs> 0 0</attrs>
+<table>
+0 <PhKey>1 95</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 1</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 2</attrs>
+<table>
+0 <PhKey>1 0</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 3</attrs>
+<table>
+0 <PhKey>1 3</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 4</attrs>
+<table>
+0 <actScript>20 1 <ActionInfos> 804000 </ActionInfos>   1
+"/*[AS]*/<br>// Construit le mask SWF pour un group &quot;cropp&eacute;&quot; (qui efface ce qui d&eacute;passe)<br>//________________________________________<br>		// R&eacute;cup&egrave;re les donn&eacute;es utiles<br>coords = $piece_of_action_coords$;<br>lg = coords[2];<br>ht = coords[3];<br>grMaster = _this;<br>		// Construit le rectangle du masque<br>_this.createEmptyMovieClip(&quot;gr&quot;, 5);<br>-&gt;gr.beginFill(255, 0);<br>-&gt;gr.moveTo(0, 0);<br>-&gt;gr.lineTo(0, ht);<br>-&gt;gr.lineTo(lg, ht);<br>-&gt;gr.lineTo(lg, 0);<br>-&gt;gr.lineTo(0, 0);<br>-&gt;gr.endFill(0, 0);<br>		// D&eacute;fini le masque<br>_this.setMask(gr);<br>/*[/AS]*/<br>"
+</actScript>
+</table>
+</piste>
+<piste><attrs> 0 5</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 6</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 7</attrs>
+<table>
+0 <PhKey>1 100</PhKey>
+</table>
+</piste>
+<piste><attrs> 0 8</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 9</attrs>
+<table>
+</table>
+</piste>
+<piste><attrs> 0 10</attrs>
+<table>
+</table>
+</piste>
+</table>
+</Ph_Piece>
+</table>
+<couchtab><attrs>10 4</attrs>
+<table>
+0 <couche> 0 2 0</couche>
+1 <couche> 0 1 1</couche>
+2 <couche> 0 0 2</couche>
+3 <couche> 0 3 3</couche>
+</table>
+</couchtab>
+</tabobj>
+<pages>0 0 13 0 </pages> </SpriteButton>
+
+
+//------- Compos # 92 -------------------------------
+<txtaff><id>92 2 "txt" 0
+</id>
+<coords>0 0 37 20 non_icon</coords>
+<txtstyle>"sans_nom61" "Arial" 14 1 3 0 128 0 128 "Arial"</txtstyle>
+<txttab><attrs>1 1</attrs>
+"Stop"
+</txttab>
+Fixe Non_saisie <var_name>"varNameDefault"</var_name></txtaff>
+
+
+//------- Compos # 93 -------------------------------
+<txtaff><id>93 2 "txt" 0
+</id>
+<coords>0 0 37 20 non_icon</coords>
+<txtstyle>"sans_nom61" "Arial" 14 1 3 0 255 200 255 "Arial"</txtstyle>
+<txttab><attrs>1 1</attrs>
+"Stop"
+</txttab>
+Fixe Non_saisie <var_name>"varNameDefault"</var_name></txtaff>
+
+
+//------- Compos # 94 -------------------------------
+<txtaff><id>94 2 "txt" 0
+</id>
+<coords>0 0 37 20 non_icon</coords>
+<txtstyle>"sans_nom61" "Arial" 14 1 3 0 0 0 0 "Arial"</txtstyle>
+<txttab><attrs>1 1</attrs>
+"Stop"
+</txttab>
+Fixe Non_saisie <var_name>"varNameDefault"</var_name></txtaff>
+
+
+//------- Compos # 95 -------------------------------
+<fillrect><id>95 4 "adjust" 0
+</id>
+<coords>0 0 42 20 non_icon</coords>
+0 0 0 0 1</fillrect>
+
+
+//------- Compos # 96 -------------------------------
+<fillrect><id>96 4 "forme_sans_nom" 0
+</id>
+<coords>0 0 42 20 non_icon</coords>
+6 255 255 255 1</fillrect>
+</table>
+</composants></eanim>
